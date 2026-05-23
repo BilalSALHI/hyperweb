@@ -9,11 +9,9 @@ import {
   Zap,
   BarChart,
   Settings,
-  Camera,
   Clock,
   Target,
   ArrowRight,
-  Check,
 } from "lucide-react";
 import "./App.css";
 
@@ -72,7 +70,7 @@ const App = () => {
     <div className="app-container">
       {/* ── NAV ── */}
       <nav>
-        <a href="#" className="logo">
+        <a href="/" className="logo">
           &lt; Hyper<span>Web &gt;</span>
         </a>
         <ul className="nav-links">
@@ -457,7 +455,7 @@ const App = () => {
 
       {/* ── FOOTER ── */}
       <footer>
-        <a href="#" className="logo">
+        <a href="/" className="logo">
           &lt;/ Hyper<span>Web &gt;</span>
         </a>
         <ul className="footer-links">
